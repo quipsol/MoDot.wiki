@@ -1,6 +1,3 @@
-
-## Building from source
-
 MoDot builds like Godot with C# support. Follow Godot's
 [Compiling](https://docs.godotengine.org/en/4.5/contributing/development/compiling/index.html) guide for
 your platform, including the
