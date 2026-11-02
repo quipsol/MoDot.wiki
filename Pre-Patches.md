@@ -10,6 +10,13 @@ Enabled pre-patches are stored in the `project.godot` file under the `[editor]` 
 pre_patches/enabled=PackedStringArray("modot.baselib.modeldbpreload", "modot.native.separateprojectmods", "modot.native.releaseinfo", "modot.native.separateprojectprofiles")
 ```
 
+MoDot also supports pre-patching via the command line. Use `--pre-patch` followed by the assemblies you want to touch.
+
+```
+MoDot.exe --path "D:/Projects/MyMod" \
+  --pre-patch "C:/path_to_modot_installation/pre_patches/Modot.Native.ReleaseInfo/modot.native.releaseinfo.dll"
+```
+
 The rest of this page explains the following:
 - [Default patches](#patches-shipped-with-modot)
 - [Making your own pre-patches](#making-your-own-pre-patches)
