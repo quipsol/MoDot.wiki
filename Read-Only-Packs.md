@@ -7,7 +7,7 @@ Multiple packs can be mounted this way. However, any resource path can still onl
 
 If multiple packs have the same resource path, the first pack mounted wins.
 
-Packs can be mounted in the editor under `Project Settings -> General -> Editor -> Mounted Packs`. Make sure `advanced settings`are shown. You can also directly write the paths into the `override.cfg` file under the `[editor]` section.
+Packs can be mounted in the editor under `Project Settings -> General -> Editor -> Mounted Packs -> Paths`. Make sure `advanced settings`are shown. You can also directly write the paths into the `override.cfg` file under the `[editor]` section.
 
 ```
 mounted_packs/paths=PackedStringArray("C:/.../steamapps/common/Slay the Spire 2/SlayTheSpire2.pck", "C:/.../steamapps/workshop/content/2868840/3737335127/BaseLib/BaseLib.pck")

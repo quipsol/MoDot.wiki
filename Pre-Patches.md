@@ -90,7 +90,7 @@ Pre-Patches are stored next to the `MoDot.exe` in the `pre_patches` folder. You 
 
 Additionally, MoDot finds pre-patches not through scanning for dlls, but through the `pre_patch_manifest.json` files. Make sure you add this file next to your dll.
 
-Their content looks like this:
+Its content looks like this:
 
 ```json
 {
