@@ -2,7 +2,7 @@ MoDot supports loading addons from packs. This way you can use MegaCrits addons 
 
 Two lists are important for this:
 
-1. `Project Settings -> General -> Editor -> Mounted Packs -> Addons`
+`Project Settings -> General -> Editor -> Mounted Packs -> Addons`
 
 This describes which pack addons are used. Their GDExtensions load and their plugins show up in the plugins list.
 
@@ -13,8 +13,9 @@ mounted_packs/addons=PackedStringArray("res://addons/spine", "res://addons/fmod"
 ```
 *Reminder that `res://` is no longer just your project. As soon as any packs are mounted, their resources are accessable through `res://` path too.*
 
+---
 
-2. `Project Settings -> Plugins`
+`Project Settings -> Plugins`
 
 Normal Godot plugins list. Here you can enable or disable the loaded addons.
 
