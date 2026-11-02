@@ -14,11 +14,10 @@ The template uses this to pack the project and copy it to its destination after 
 
 Instead of packing the entire project, the default packer deviates in the following ways:
 
-1. **Scope:** Only packs `res://<mod name>/`, the `.cs` and `.cs.uid` files of `res://<mod name>Code/`, and folders passed as arguments after `--`.
-2. **Dependencies:** Files your mod needs from elsewhere in the project are packed.
-3. **Game Files:** Never packed! Any file whose context is `mounted` is skipped.
-5. **project.godot:** Not packed, the game has its own.
-6. **Caches:** Not included.
+ - **Scope:** Only packs `res://<mod name>/`, the `.cs` and `.cs.uid` files of `res://<mod name>Code/`, and folders passed as arguments after `--`.
+ - **Dependencies:** Files your mod needs from elsewhere in the project are packed.
+ - **Game Files:** Never packed! Any file whose context is `mounted` is skipped.
+ - **project.godot:** Not packed, the game has its own.
 
 Additional Notes:
  - **Everything** in `res://<mod name>/` is packed. This includes files such as `.psd` or `.kra`.

@@ -2,8 +2,7 @@
 
 ### Getting Started
 - [[Installation]]
-- [[Building from Source|Building-from-Source]]
-- [[Your First Mod|Your-First-Mod]]
+- [[Your First Project|Your-First-Project]]
 
 ### Features
 - [[Read Only Packs|Read-Only-Packs]]
