@@ -13,6 +13,3 @@
 - [[Mod Packers|Mod-Packers]]
 - [[Hot Reloading|Hot-Reloading]]
 
-### Help
-- [[Troubleshooting]]
-- [[FAQ]]
