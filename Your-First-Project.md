@@ -47,7 +47,7 @@ Migrating a project is more manual work. And the specifics depend on when you cr
 
 </br>
 
-Copy the content of `project.godot` from one provided by a [template on the github](https://github.com/quipsol/ModDot-Sts2ModTemplate/blob/master/content/ModTemplate/project.godot)
+Copy the content of `project.godot` from one provided by a [template on the github](https://github.com/quipsol/ModDot-Sts2ModTemplate/blob/moddot/content/ModTemplate/project.godot)
 You want to copy the entire thing into your `project.godot` file. Then make sure replace `ModTemplate` with your project name where ever it appears.
 
 </br>
