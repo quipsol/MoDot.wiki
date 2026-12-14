@@ -1,5 +1,5 @@
 
-You can download the latest release from the [Releases](https://github.com/quipsol/godot_4.5.1_sts2_modding/releases) page.
+You can download the latest release from the [Releases](https://github.com/quipsol/MoDot/releases) page.
 
 After downloading the zip, unzip MoDot in your desired folder. At this point MoDot is ready to use and I recommend to continue with [[Your First Project|Your-First-Project]]
 
